@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1626"/>
+      <stop offset="100%" stop-color="#1E3652"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#sky)" stroke="#355A7D" stroke-width="2.5"/>
+  <!-- 3 reverse wind shear ribbons -->
+  <path d="M9 17 H25 M21 14 L25 17 L21 20" stroke="#46C9EB" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+  <path d="M55 30 H39 M43 27 L39 30 L43 33" stroke="#F0AE44" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+  <path d="M10 43 H24 M20 40 L24 43 L20 46" stroke="#48D29B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+  <!-- Alpine ridge & bullseye pad -->
+  <path d="M6 56 L18 46 L26 51 L38 51 L48 45 L58 56 Z" fill="#122134"/>
+  <rect x="20" y="51" width="24" height="5" rx="2" fill="#27384C" stroke="#C7D6E6" stroke-width="1"/>
+  <rect x="28" y="50.5" width="8" height="6" rx="1.5" fill="#F25A5A"/>
+  <!-- Parachute suspension lines -->
+  <path d="M19 26 L32 39 M27 25 L32 39 M37 25 L32 39 M45 26 L32 39" stroke="#EEF2F7" stroke-width="1.4" opacity="0.9"/>
+  <!-- Orange-white canopy -->
+  <path d="M16 26 A16 12 0 0 1 48 26 Z" fill="#F26B3A" stroke="#2E2318" stroke-width="1.4"/>
+  <path d="M26 26 A6 11.5 0 0 1 38 26 Z" fill="#EEF2F7"/>
+  <!-- Supply crate -->
+  <rect x="26" y="37" width="12" height="10" rx="2" fill="#D98E3E" stroke="#2E2318" stroke-width="1.4"/>
+  <rect x="27" y="40.5" width="10" height="3" fill="#F26B3A"/>
+  <rect x="30.5" y="38" width="3" height="8" fill="#EEF2F7"/>
+</svg>
